@@ -99,9 +99,8 @@ export default function ProfilePage() {
     await detectAndSetLocation(false);
   };
 
-  const handleCallChoyxona = (e) => {
+  const handleCallChoyxona = (phoneNumber = '+998902905652', displayPhone = '+998 90 290 56 52') => {
     telegram.triggerHaptic('medium');
-    const phoneNumber = '+998200000149';
     try {
       window.location.href = `tel:${phoneNumber}`;
     } catch (err) {}
@@ -113,7 +112,7 @@ export default function ProfilePage() {
       a.click();
       document.body.removeChild(a);
     } catch (err) {}
-    showToast("📞 Qo'ng'iroq qilinmoqda: +998 20 000 01 49");
+    showToast(`📞 Qo'ng'iroq qilinmoqda: ${displayPhone}`);
   };
 
   // Ruxsat etilgan admin Telegram ID'lari (7048168954, 8340079081, 6854375080)
@@ -456,14 +455,24 @@ export default function ProfilePage() {
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={handleCallChoyxona}
-          className="w-full py-2.5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs rounded-xl shadow-md transition flex items-center justify-center gap-2 active:scale-95 cursor-pointer"
-        >
-          <PhoneCall size={14} />
-          <span>Qo‘ng‘iroq qilish: +998 20 000 01 49</span>
-        </button>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+          <button
+            type="button"
+            onClick={() => handleCallChoyxona('+998902905652', '+998 90 290 56 52')}
+            className="w-full py-2.5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs rounded-xl shadow-md transition flex items-center justify-center gap-1.5 active:scale-95 cursor-pointer"
+          >
+            <PhoneCall size={13} />
+            <span>+998 90 290 56 52</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => handleCallChoyxona('+998507231133', '+998 50 723 11 33')}
+            className="w-full py-2.5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs rounded-xl shadow-md transition flex items-center justify-center gap-1.5 active:scale-95 cursor-pointer"
+          >
+            <PhoneCall size={13} />
+            <span>+998 50 723 11 33</span>
+          </button>
+        </div>
       </div>
 
       {/* Admin Panel tugmasi - faqat tasdiqlangan Adminlar (7048168954) uchun ko'rinadi */}

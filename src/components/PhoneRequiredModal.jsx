@@ -14,6 +14,8 @@ export default function PhoneRequiredModal() {
     userPhone !== '+998 90 377 30 00' &&
     userPhone !== '+998903773000' &&
     userPhone !== '+998 20 000 01 49' &&
+    userPhone !== '+998 90 290 56 52' &&
+    userPhone !== '+998 50 723 11 33' &&
     userPhone.length >= 9
   );
 

@@ -58,7 +58,7 @@ Boshlash uchun pastdagi "Start" tugmasini bosing! 👇`;
   });
 
   // 3. Bot Biosi (Short Description - max 120 belgilar)
-  const shortDescriptionText = `Milliy taomlar, tandir shashliklar va yetkazib berish xizmati! 🫖🔥 Buyurtma: +998 20 000 01 49`;
+  const shortDescriptionText = `Milliy taomlar, tandir shashliklar va yetkazib berish xizmati! 🫖🔥 Tel: +998 90 290 56 52 / +998 50 723 11 33`;
 
   results.setShortDescription = await callTg('setMyShortDescription', {
     short_description: shortDescriptionText

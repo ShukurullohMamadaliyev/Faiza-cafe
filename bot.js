@@ -187,7 +187,10 @@ function getInlineActionKeyboard(userId = 0) {
         }
       ],
       [
-        { text: '📞 +998 20 000 01 49 ga qo‘ng‘iroq', url: 'tel:+998200000149' }
+        { text: '📞 +998 90 290 56 52 ga qo‘ng‘iroq', url: 'tel:+998902905652' }
+      ],
+      [
+        { text: '📞 +998 50 723 11 33 ga qo‘ng‘iroq', url: 'tel:+998507231133' }
       ]
     ]
   };
@@ -445,7 +448,9 @@ Oshpazlarimiz taomni tayyorlashni boshlashdi. Tashrifingizdan mamnunmiz! 🫖✨
     user.phone &&
     user.phone !== '+998 90 377 30 00' &&
     user.phone !== '+998903773000' &&
-    user.phone !== '+998 20 000 01 49'
+    user.phone !== '+998 20 000 01 49' &&
+    user.phone !== '+998 90 290 56 52' &&
+    user.phone !== '+998 50 723 11 33'
   );
 
   let userAppUrl = webAppUrl;
@@ -522,7 +527,7 @@ Rishton tumanidagi eng fayzli va mazali milliy taomlar maskani:
 🕒 **Ish vaqti:** Har kuni 08:00 – 23:00
 🚖 **Yetkazib berish:** Tezkor va sifatli yetkazib berish!
 📍 **Manzil:** Rishton tumani, Milliy bank ro‘parasi
-📞 **Aloqa:** +998 20 000 01 49
+📞 **Aloqa:** +998 90 290 56 52 | +998 50 723 11 33
 
 *«Dasturxoningiz to‘kin, choyingiz shirin bo‘lsin!»*`;
 
@@ -562,7 +567,8 @@ Xaritada ko‘rish yoki yetkazib berish buyurtmasi uchun pastdagi **"🍽 Menyu 
 
 Biz har doim sizning xizmatingizdamiz! Buyurtma, stol band qilish yoki savollaringiz bo‘lsa marhamat:
 
-📞 **Aloqa markazi:** \`+998200000149\`
+📞 **1-aloqa liniyasi:** \`+998902905652\` (+998 90 290 56 52)
+📞 **2-aloqa liniyasi:** \`+998507231133\` (+998 50 723 11 33)
 🕒 **Ish vaqti:** Har kuni 08:00 dan 23:00 gacha
 📍 **Manzil:** Rishton tumani, Milliy bank ro‘parasi
 
@@ -713,7 +719,7 @@ async function handleCallbackQuery(query) {
         cook: `🍳 *Hurmatli mijoz!* Sizning *#${orderId}* raqamli buyurtmangiz hozir oshxonada tayyorlanmoqda!`,
         delv: `🛵 *Hurmatli mijoz!* Sizning *#${orderId}* raqamli buyurtmangiz yo‘lga chiqdi!`,
         comp: `🎉 *Hurmatli mijoz!* Sizning *#${orderId}* raqamli buyurtmangiz yetkazildi! Yoqimli ishtaha! 🫖✨`,
-        canc: `❌ *Hurmatli mijoz!* Sizning *#${orderId}* raqamli buyurtmangiz bekor qilindi. Savollar bo‘lsa: +998 20 000 01 49`
+        canc: `❌ *Hurmatli mijoz!* Sizning *#${orderId}* raqamli buyurtmangiz bekor qilindi. Savollar bo‘lsa: +998 90 290 56 52 / +998 50 723 11 33`
       };
 
       await tg('sendMessage', {
@@ -749,7 +755,7 @@ async function initBotSettings() {
 
     // 2. Short Description (Bio)
     await tg('setMyShortDescription', {
-      short_description: `Milliy taomlar, tandir shashliklar va yetkazib berish xizmati! 🫖🔥 Buyurtma: +998 20 000 01 49`
+      short_description: `Milliy taomlar, tandir shashliklar va yetkazib berish xizmati! 🫖🔥 Tel: +998 90 290 56 52 / +998 50 723 11 33`
     });
 
     // 3. Mini App Menu Button
